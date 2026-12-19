@@ -72,13 +72,20 @@ Charles Proxy is an HTTP proxy and HTTP monitor that enables developers to view 
 
 Everything profiled for Charles Proxy is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/charles-proxy/](https://apis.io/providers/charles-proxy/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
 - [Charles Proxy](https://apis.io/apis/charles-proxy/charles-proxy/) — Charles Proxy is a cross-platform desktop HTTP proxy and monitor that sits between client applications and the Internet to capture, inspect, and modify…
+- [Charles Proxy API](https://apis.io/apis/charles-proxy/charles-proxy-api/) — Charles Proxy API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-19); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Charles Proxy API Rules](https://apis.io/rules/charles-proxy/charles-proxy-rules/)
 
 #### Security (1)
 
@@ -112,21 +119,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://www.charlesproxy.com/documentation/)
 - [Pricing](https://www.charlesproxy.com/buy/)
 - [Support](https://www.charlesproxy.com/documentation/faqs/)
-- [Blog](https://www.charlesproxy.com/news/)
 - [Privacy policy](https://www.charlesproxy.com/privacy/)
 
 ## API Evangelist rating
 
-**Kin Score 17.0** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 15.7** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 26.2 |
-| Access clarity | 28.9 |
+| Access clarity | 27.7 |
 
 **Agent readiness 0.6** — human-only
 
@@ -151,8 +157,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 9.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 3.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/charles-proxy/](https://apis.io/providers/charles-proxy/).
 
